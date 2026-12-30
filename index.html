@@ -1,0 +1,107 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Hey there, Sleepy Head</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101842;color:#fff9e9;height:370vh;text-align:center}main{position:fixed;inset:0;overflow:hidden;background:radial-gradient(ellipse at 50% 75%,#647dca,#233873 55%,#0c1235)}#dawn{position:absolute;inset:0;background:linear-gradient(#444a9c,#b59ede,#ffbca7)}
+i,b{position:absolute;font-style:normal;color:#ffeda5;text-shadow:0 0 12px #ffdf89;animation:shine 3s infinite alternate}i{background:white;border-radius:100%;box-shadow:0 0 8px white}
+@keyframes shine{to{opacity:.28}}
+section{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;pointer-events:none}
+h1{font:italic clamp(38px,min(10vw,8vh),86px)/1.08 Georgia,serif;margin:0;text-shadow:0 3px 20px #25144766;letter-spacing:-.035em}
+small,button{font:600 11px Arial;letter-spacing:3px;text-transform:uppercase;color:inherit}button{background:none;border:none;cursor:pointer;padding:14px}
+#sky{width:min(104vw,61vh,610px);overflow:visible;filter:drop-shadow(0 0 25px #87caff50)}
+#nap{transform-origin:250px 260px;animation:breathe 3s ease-in-out infinite alternate}
+@keyframes breathe{to{transform:translateY(-6px) rotate(2deg)}}
+#cue{position:absolute;bottom:5%;left:50%;transform:translateX(-50%);white-space:nowrap}#cue span{display:block;font:26px Georgia;margin-top:7px}
+#cloud{position:absolute;bottom:-6vh;width:100%;height:32vh;filter:blur(4px)}
+#cloud div{position:absolute;background:radial-gradient(ellipse at 50% 20%,#dae4ff,#879bdf 65%);border-radius:50%;width:34%;height:100%}
+#garden{position:absolute;inset:0;pointer-events:none}#garden svg{position:absolute;bottom:-3%;width:min(25vw,23vh);transform-origin:bottom}
+#lights{position:absolute;top:0;width:100%;height:27%;left:0}
+#hello h1{font-style:normal}em{color:#fff0af}#hello small{font:italic clamp(26px,5vw,46px) Georgia;text-transform:none;letter-spacing:0;margin-top:20px}
+#kiss{width:min(68vw,36vh);filter:drop-shadow(0 12px 32px #1357db80);animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.07)}}
+#end h1{font-size:clamp(26px,min(7.6vw,5vh),55px);max-width:17em;padding:0 15px}#end small{margin:5px 0 24px}#again{position:absolute;bottom:2%}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+
+canvas{position:fixed;inset:0;pointer-events:none}
+.depth #fly,.depth #kiss svg{visibility:hidden}
+#cue,#again{text-shadow:0 1px 6px #101842}
+#hello small{color:#fff;text-shadow:0 2px 8px #603575}
+#cloud{opacity:.68}
+#intro small{font-size:clamp(10px,1.5vh,14px)}
+#kiss svg{display:block;width:100%}
+#garden svg{overflow:visible}
+#lights{filter:drop-shadow(0 0 10px #ffbf75)}
+@media(max-height:500px){#end h1{font-size:20px}#kiss{width:28vh;padding:0}#end small{margin:0 0 8px}#again{bottom:0}}
+</style>
+<main><div id=dawn></div><div aria-hidden=true id=stars></div><div id=cloud></div>
+<section id=intro><small>✦　 While you were sleeping　 ✦</small>
+<svg id=sky viewBox="0 0 500 470" role=img aria-label="A sleepy blue butterfly nestled in a golden crescent">
+<defs>
+<linearGradient id=gold x2=".5" y2="1"><stop stop-color="#ffefbb"/><stop offset="1" stop-color="#ffb860"/></linearGradient>
+<radialGradient id=blue cx=".4" cy=".3" r=".8"><stop stop-color="#bafaff"/><stop offset=".5" stop-color="#58c5ff"/><stop offset="1" stop-color="#4443ca"/></radialGradient>
+<g id=wing stroke="#222d83" stroke-width="6"><path fill="url(#blue)" d="M245 260C180 139 61 70 85 190Q94 251 165 263C85 328 205 408 245 285Z"/>
+<path fill="#d7ffff" opacity=".8" stroke="none" d="M118 167Q144 158 211 242Q129 212 118 167M156 316Q155 277 214 275Z"/>
+<path stroke="#fff" stroke-width="9" stroke-linecap="round" d="M106 158l0 1m7 36v1m16 19v2m54 104v1"/></g>
+</defs>
+<path fill="url(#gold)" stroke="#fff2c1" stroke-width="5" d="M221 45A187 187 0 1 0 437 286A165 165 0 0 1 221 45" style="filter:drop-shadow(0 0 20px #ffc36c80)"/>
+<g id=fly><g id=nap>
+<g id=wings><use href="#wing"/><use href="#wing" transform="translate(500) scale(-1 1)"/></g>
+<g stroke="#243578" stroke-width="5" fill="url(#blue)" stroke-linecap="round">
+<ellipse cx="250" cy="302" rx="37" ry="54"/>
+<path fill="none" d="M235 193Q226 126 198 135M265 193Q274 126 302 135"/>
+<circle cx="198" cy="135" r="11"/><circle cx="302" cy="135" r="11"/>
+<rect x="162" y="165" width="176" height="136" rx="68"/>
+<ellipse fill="#fff0da" stroke="none" cx="250" cy="244" rx="75" ry="53"/>
+<path stroke="#ffa6ac" stroke-width="14" d="M194 257h12m88 0h12"/>
+<path id=asleep d="M201 234q12 15 25 0m48 0q13 15 25 0" fill="none"/>
+<g id=awake fill="#272654"><ellipse cx="215" cy="235" rx="8" ry="12"/><ellipse cx="285" cy="235" rx="8" ry="12"/><path stroke="white" d="M213 230h1m69 0h1"/></g>
+<path d="M242 256q8 10 16 0" fill="none" stroke-width="4"/>
+<ellipse cx="229" cy="303" rx="15" ry="13"/><ellipse cx="271" cy="303" rx="15" ry="13"/></g></g></g>
+<g id=zzz fill="white" font-family="Georgia" font-style="italic"><text x="333" y="151" font-size="24">z</text><text x="357" y="123" font-size="35">z</text><text x="384" y="88" font-size="49">Z</text></g></svg>
+</section>
+<button id=cue>Scroll to wake her<span>⌄</span></button>
+<svg id=lights viewBox="0 0 600 160" preserveAspectRatio="none"></svg><div id=garden></div>
+<section id=hello><h1>Hey there<br><em>Sleepy head,</em></h1><small>did you slept well?</small></section>
+<section id=end><button id=kiss aria-label="Play a kiss"><svg viewBox="0 0 240 220"><defs><radialGradient id=h cx=".35" cy=".22" r=".8"><stop stop-color="#85edff"/><stop offset=".58" stop-color="#258dff"/><stop offset="1" stop-color="#243dcc"/></radialGradient></defs><path fill="url(#h)" stroke="#9ceaff" stroke-width="3" d="M120 209C-110 58 69 -50 120 48C171 -50 350 58 120 209"/><path d="M37 69Q41 42 66 39" stroke="white" stroke-width="11" opacity=".8" fill="none" stroke-linecap="round"/></svg></button><small>Tap for a kiss</small><h1>You bring shame to the sleeping beauty when you sleep kutta,<br><em>Ummmmaaa!!!</em></h1><button id=again>↺　Start again</button></section>
+</main><audio id=sound src="kiss.wav" preload=auto></audio>
+<script src="gsap.min.js"></script><script>
+const rand=Math.random
+for(let j=0;j<155;j++){
+let tag=j%8?'i':'b'
+stars.innerHTML+='<'+tag+' style="left:'+rand()*100+'%;top:'+rand()*100+'%;width:2px;height:2px;font-size:'+(8+rand()*19)+'px;animation-delay:-'+rand()*4+'s">'+(tag=='b'?'✦':'')+'</'+tag+'>'}
+for(let j=0;j<13;j++)cloud.innerHTML+='<div style="left:'+(j*10-25)+'%;top:'+(15+Math.sin(j*2)*12+40*Math.sin(Math.PI*j/12))+'%"></div>'
+let bulbs=''
+for(let j=0;j<=24;j++){let x=j*25,y=12+4*(x%300)*(300-x%300)/90000*83
+bulbs+='<circle cx="'+x+'" cy="'+y+'" r="4" fill="#fff6b4" style="filter:drop-shadow(0 0 6px gold)"/>'}
+lights.innerHTML='<path d="M0 12Q150 178 300 12T600 12" fill="none" stroke="#ffdba2"/>'.replace('T600','Q450 178 600')+bulbs
+for(let j=0;j<15;j++){
+let petals=''
+for(let k=0;k<7;k++)petals+='<ellipse cy="-21" rx="12" ry="23" transform="rotate('+k*360/7+')" />'
+garden.innerHTML+='<svg style="left:'+((j-1)*8-9)+'%;height:'+(18+rand()*16)+'%" viewBox="0 0 100 160"><path d="M50 46Q30 120 55 170M44 130Q4 120 9 90Q40 98 44 130M44 148Q86 142 88 106Q56 109 44 148" stroke="#549c96" stroke-width="4" fill="#76bfae"/><g transform="translate(50 46)" fill="'+['#ffbddc','#fff8dd','#a7dfff'][j%3]+'">'+petals+'<circle r="14" fill="#ffbc51"/></g></svg>'}
+const clamp=x=>Math.min(1,Math.max(0,x))
+let played=false
+function play(){sound.currentTime=0;sound.play().catch(()=>{})}
+const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches
+const state={p:0}
+function paint(){
+let p=state.p,w=clamp(p*5),a=clamp((p-.23)*5),b=clamp((p-.61)*4)
+dawn.style.opacity=a*.86-b*.53
+intro.style.opacity=1-a;cue.style.opacity=1-w;cue.disabled=w>.7
+fly.setAttribute('transform','translate(250 '+(250-67*w)+') rotate('+(-12+12*w)+') translate(-250 -250)')
+wings.setAttribute('transform','translate(250 0) scale('+(.63+.48*w)+' 1) translate(-250 0)')
+zzz.style.opacity=1-w;asleep.style.opacity=1-clamp(4*w-2);awake.style.opacity=clamp(4*w-2)
+hello.style.opacity=lights.style.opacity=a*(1-b)
+hello.style.transform='translateY('+((1-a-b)*20)+'vh)'
+Array.from(garden.children).forEach((el,j)=>el.style.transform='scale('+clamp((p-.26-j%4*.035)*7)*(1-b)+')')
+end.style.opacity=b;end.inert=b<.6;kiss.style.pointerEvents=again.style.pointerEvents=b>.6?'auto':'none'
+if(b>.93&&!played){played=true;play()}if(b<.1)played=false
+}
+function follow(){
+const p=clamp(scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))
+gsap.to(state,{p,duration:reduced?0:.46,ease:'power2.out',overwrite:true,onUpdate:paint})
+}
+onscroll=onresize=follow;paint();follow()
+gsap.from('#intro small',{opacity:0,y:12,duration:reduced?0:1.2})
+if(!reduced)gsap.to('#cue span',{y:7,repeat:-1,yoyo:true,duration:1,ease:'sine.inOut'})
+cue.onclick=()=>scrollTo({top:innerHeight*1.38,behavior:'smooth'})
+again.onclick=()=>scrollTo({top:0,behavior:'smooth'})
+kiss.onclick=()=>{play();if(window.burst){window.burst();return}for(let j=0;j<21;j++){let e=document.createElement('b');e.textContent='♥';e.style.cssText='left:50%;top:34%;color:#92edff;font-size:24px;pointer-events:none';document.body.querySelector('main').append(e);e.animate([{},{transform:'translate('+(rand()-.5)*550+'px,-'+rand()*440+'px)',opacity:0}],1100).onfinish=()=>e.remove()}}
+</script><script type=module src="dream.js"></script></html>
